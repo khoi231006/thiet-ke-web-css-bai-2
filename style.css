@@ -1,0 +1,16 @@
+body {
+  background-color: lightblue;
+}
+
+.title-primary {
+  color: red;
+}
+
+.title-secondary {
+  color: tomato;
+}
+
+.address {
+  color: blue;
+  font-size: 20px;
+}
